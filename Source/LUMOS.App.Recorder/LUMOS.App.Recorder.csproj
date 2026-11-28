@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <LumosSdkProject Condition="'$(LumosSdkProject)' == ''">$(MSBuildThisFileDirectory)../../../../LUMOS/Source/LUMOS.Sdk/LUMOS.Sdk.csproj</LumosSdkProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="$(LumosSdkProject)" />
+  </ItemGroup>
+</Project>

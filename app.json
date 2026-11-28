@@ -1,0 +1,19 @@
+{
+  "id": "recorder",
+  "name": "Recorder",
+  "version": "1.0.0",
+  "category": "Media",
+  "brandHex": "#9B2C2C",
+  "permissions": [
+    "HardwareAudio",
+    "StorageMedia"
+  ],
+  "services": [
+    "ILumosAudioService",
+    "ILumosStorageService",
+    "ILumosDisplayService",
+    "ILumosSystemService"
+  ],
+  "sdk": "OpenSystemQuery.LUMOS.Sdk >= 1.0.0",
+  "registrar": "LUMOS.App.Recorder.AppModule"
+}
